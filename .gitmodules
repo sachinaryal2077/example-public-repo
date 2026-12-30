@@ -1,0 +1,3 @@
+[submodule "app/(enterprise-code)"]
+	path = app/(enterprise-code)
+	url = git@github.com:sachinaryal2077/private-enterprise-code.git
